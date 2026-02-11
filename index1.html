@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Encryption & Decryption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🔐 Secure File Encryption & Decryption</h2>
+
+        <input type="file" id="fileInput" accept=".txt">
+        
+        <input type="password" id="password" placeholder="Enter Secret Key">
+
+        <div class="buttons">
+            <button onclick="encryptFile()">Encrypt</button>
+            <button onclick="decryptFile()">Decrypt</button>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
